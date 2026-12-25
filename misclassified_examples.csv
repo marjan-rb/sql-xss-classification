@@ -1,0 +1,13 @@
+payload,actual,predicted
+;system('cat /etc/passwd'),cmdi,norm
+(2329=4209)*1,sqli,norm
+'1,sqli,norm
+asdf3334,cmdi,norm
+& ping -i 30 127.0.0.1 &,cmdi,norm
+"1'qhfy<'"">utwq",sqli,norm
+(8266=8266)*9900,sqli,norm
+|nid,cmdi,norm
+c:/windows/win.ini,path-traversal,norm
+"a=""get"";",xss,norm
+'false',cmdi,norm
+"&&+|+dir c:"",12,cmdi,anom $&&dir c:""",cmdi,norm
